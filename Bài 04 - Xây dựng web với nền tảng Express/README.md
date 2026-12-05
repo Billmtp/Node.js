@@ -10,10 +10,9 @@
 
 ## 📂 Danh sách các bài tập trong Bài 04
 
-### [Baitapvidu — Bài tập ví dụ](./Baitapvidu/)
-* **Nội dung:** 6 ví dụ thực hành Express.js (Ứng dụng đầu tiên, Route, Middleware, Template Engine Pug, Error Handling, Dự án Calculator mô hình MVC).
-* **Chi tiết & Minh chứng:** [`Baitapvidu/README.md`](./Baitapvidu/README.md)
-
-### [Bt01 — Bài 01. Xây dựng website giới thiệu cá nhân](./Bt01/)
-* **Mã nguồn:** [`Bt01/app.js`](./Bt01/app.js)
-* **Chi tiết & Minh chứng:** [`Bt01/README.md`](./Bt01/README.md)
+1. **[Baitapvidu](./Baitapvidu/)** — Bài tập ví dụ (6 ví dụ Express.js + MVC Calculator)
+2. **[Bt01](./Bt01/)** — Bài 01. Xây dựng website giới thiệu cá nhân
+3. **[Bt02](./Bt02/)** — Bài 02. Xây dựng website tra cứu sản phẩm
+4. **[Bt03](./Bt03/)** — Bài 03. Xây dựng hệ thống giám sát truy cập
+5. **[Bt04](./Bt04/)** — Bài 04. Xây dựng ứng dụng tính điểm học tập
+6. **[Bt05](./Bt05/)** — Bài 05. Xây dựng website quản lý thư viện (MVC)

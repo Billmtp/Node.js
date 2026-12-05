@@ -38,3 +38,7 @@
 ### [Bài 04 - Xây dựng web với nền tảng Express](./Bài%2004%20-%20Xây%20dựng%20web%20với%20nền%20tảng%20Express/)
 * **[Baitapvidu](./Bài%2004%20-%20Xây%20dựng%20web%20với%20nền%20tảng%20Express/Baitapvidu/):** Bài tập ví dụ (6 ví dụ Express.js + MVC Calculator)
 * **[Bt01](./Bài%2004%20-%20Xây%20dựng%20web%20với%20nền%20tảng%20Express/Bt01/):** Bài 01. Xây dựng website giới thiệu cá nhân (`app.js`)
+* **[Bt02](./Bài%2004%20-%20Xây%20dựng%20web%20với%20nền%20tảng%20Express/Bt02/):** Bài 02. Xây dựng website tra cứu sản phẩm (`app.js`)
+* **[Bt03](./Bài%2004%20-%20Xây%20dựng%20web%20với%20nền%20tảng%20Express/Bt03/):** Bài 03. Xây dựng hệ thống giám sát truy cập (`app.js`)
+* **[Bt04](./Bài%2004%20-%20Xây%20dựng%20web%20với%20nền%20tảng%20Express/Bt04/):** Bài 04. Xây dựng ứng dụng tính điểm học tập (`app.js` + Pug)
+* **[Bt05](./Bài%2004%20-%20Xây%20dựng%20web%20với%20nền%20tảng%20Express/Bt05/):** Bài 05. Xây dựng website quản lý thư viện theo mô hình MVC (`app.js`)

@@ -1,0 +1,14 @@
+{
+  "name": "bai04-bt02-tra-cuu-san-pham",
+  "version": "1.0.0",
+  "description": "Bài 04 - Bt02: Website tra cứu sản phẩm với Express Framework",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "author": "Lê Trần Thạnh - CD-CNTT18B27",
+  "license": "ISC"
+}

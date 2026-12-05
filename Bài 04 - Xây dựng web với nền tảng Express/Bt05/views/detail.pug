@@ -1,0 +1,25 @@
+extends layout
+
+block content
+  .card
+    h2(style="margin-bottom:14px;") Chi tiết sách: #{book.title}
+    p(style="margin:6px 0;")
+      strong Mã sách: 
+      | #{book.id}
+    p(style="margin:6px 0;")
+      strong Tác giả: 
+      | #{book.author}
+    p(style="margin:6px 0;")
+      strong Thể loại: 
+      | #{book.category}
+    p(style="margin:6px 0;")
+      strong Năm xuất bản: 
+      | #{book.year}
+    p(style="margin:6px 0;")
+      strong Số lượng tồn: 
+      | #{book.quantity}
+    .actions(style="margin-top:18px;")
+      a.btn.btn-sec(href="/books") ← Quay lại danh sách
+      a.btn.btn-warn(href=`/books/${book.id}/edit`) Chỉnh sửa
+      form(action=`/books/${book.id}/delete` method="post" style="display:inline;")
+        button.btn.btn-danger(type="submit") Xóa sách

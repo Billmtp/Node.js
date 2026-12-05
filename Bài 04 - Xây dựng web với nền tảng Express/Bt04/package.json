@@ -1,0 +1,15 @@
+{
+  "name": "bai04-bt04-tinh-diem-hoc-tap",
+  "version": "1.0.0",
+  "description": "Bài 04 - Bt04: Ứng dụng tính điểm học tập bằng Express và Pug",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "pug": "^3.0.3"
+  },
+  "author": "Lê Trần Thạnh - CD-CNTT18B27",
+  "license": "ISC"
+}

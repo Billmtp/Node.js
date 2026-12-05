@@ -1,0 +1,46 @@
+doctype html
+html(lang="vi")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1.0")
+    title Tính điểm học tập | Bài 04 - Bt04
+    style.
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body { font-family: 'Segoe UI', Arial, sans-serif; background: #f1f5f9; color: #0f172a; padding: 28px 16px; }
+      .wrap { max-width: 560px; margin: 0 auto; background: #fff; padding: 28px; border-radius: 14px; box-shadow: 0 6px 20px rgba(15,23,42,0.08); }
+      h1 { font-size: 22px; margin-bottom: 6px; color: #1d4ed8; }
+      .sub { color: #64748b; font-size: 13px; margin-bottom: 20px; }
+      label { display: block; font-weight: 600; font-size: 14px; margin: 12px 0 6px; }
+      input { width: 100%; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 14px; }
+      button { margin-top: 18px; width: 100%; background: #1d4ed8; color: #fff; border: none; padding: 11px; border-radius: 8px; font-size: 15px; font-weight: 600; cursor: pointer; }
+      .result { margin-top: 20px; padding: 16px; border-radius: 10px; background: #f0fdf4; border: 1px solid #86efac; }
+      .error { margin-top: 20px; padding: 14px; border-radius: 10px; background: #fef2f2; border: 1px solid #fca5a5; color: #b91c1c; font-weight: 600; }
+      .score { font-size: 24px; font-weight: 700; color: #15803d; margin: 6px 0; }
+      footer { text-align: center; margin-top: 18px; font-size: 12px; color: #64748b; }
+  body
+    .wrap
+      h1 🎓 Ứng Dụng Tính Điểm Học Tập
+      p.sub Trọng số: Thường xuyên (20%) · Giữa kỳ (30%) · Cuối kỳ (50%)
+      form(action="/calculate" method="post")
+        label(for="hoTen") Họ và tên sinh viên
+        input#hoTen(type="text" name="hoTen" placeholder="VD: Lê Trần Thạnh" value=form.hoTen || '')
+        label(for="thuongXuyen") Điểm thường xuyên (20%)
+        input#thuongXuyen(type="number" step="0.1" name="thuongXuyen" placeholder="0 - 10" value=form.thuongXuyen || '')
+        label(for="giuaKy") Điểm giữa kỳ (30%)
+        input#giuaKy(type="number" step="0.1" name="giuaKy" placeholder="0 - 10" value=form.giuaKy || '')
+        label(for="cuoiKy") Điểm cuối kỳ (50%)
+        input#cuoiKy(type="number" step="0.1" name="cuoiKy" placeholder="0 - 10" value=form.cuoiKy || '')
+        button(type="submit") Tính điểm trung bình
+      if error
+        .error ⚠️ Lỗi: #{error}
+      if result
+        .result
+          p
+            strong Sinh viên: 
+            | #{result.hoTen}
+          p Điểm thành phần: TX = #{result.tx} (20%) | GK = #{result.gk} (30%) | CK = #{result.ck} (50%)
+          .score Điểm trung bình: #{result.dtb}
+          p
+            strong Xếp loại học tập: 
+            | #{result.loai}
+      footer Sinh viên: Lê Trần Thạnh (CD-CNTT18B27) · Lớp CĐ-CNTT18B

@@ -1,0 +1,41 @@
+extends layout
+
+block content
+  .card
+    .toolbar
+      h2 Danh sách sách (#{books.length} quyển)
+      form.search-form(action="/books" method="get")
+        input(type="text" name="q" placeholder="Tìm tên, tác giả, thể loại..." value=q)
+        button.btn(type="submit") Tìm kiếm
+        if q
+          a.btn.btn-sec(href="/books") Tất cả
+        a.btn(href="/books/new") + Thêm sách
+    if books.length === 0
+      p Không tìm thấy quyển sách nào phù hợp với từ khóa "#{q}".
+    else
+      table
+        thead
+          tr
+            th Mã
+            th Tên sách
+            th Tác giả
+            th Thể loại
+            th Năm XB
+            th SL
+            th Thao tác
+        tbody
+          each b in books
+            tr
+              td
+                strong #{b.id}
+              td #{b.title}
+              td #{b.author}
+              td #{b.category}
+              td #{b.year}
+              td #{b.quantity}
+              td
+                .actions
+                  a.btn(href=`/books/${b.id}`) Chi tiết
+                  a.btn.btn-warn(href=`/books/${b.id}/edit`) Sửa
+                  form(action=`/books/${b.id}/delete` method="post" style="display:inline;")
+                    button.btn.btn-danger(type="submit") Xóa

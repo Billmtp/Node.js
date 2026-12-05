@@ -1,0 +1,14 @@
+{
+  "name": "bai04-bt03-giam-sat-truy-cap",
+  "version": "1.0.0",
+  "description": "Bài 04 - Bt03: Hệ thống giám sát truy cập với Middleware Express",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "author": "Lê Trần Thạnh - CD-CNTT18B27",
+  "license": "ISC"
+}

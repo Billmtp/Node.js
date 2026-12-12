@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RESTful API Quản lý công việc cá nhân | Bài 05</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Segoe UI', Arial, sans-serif; background: #f1f5f9; color: #0f172a; padding: 24px; }
+    .wrap { max-width: 960px; margin: 0 auto; }
+    header { background: #0f172a; color: #fff; padding: 20px 24px; border-radius: 14px; margin-bottom: 18px; }
+    header p { color: #94a3b8; font-size: 13px; margin-top: 4px; }
+    .card { background: #fff; border-radius: 12px; padding: 20px; margin-bottom: 16px; box-shadow: 0 4px 12px rgba(15,23,42,0.06); }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 10px; }
+    th, td { border: 1px solid #e2e8f0; padding: 9px 10px; text-align: left; }
+    th { background: #f8fafc; }
+    .m { font-weight: 700; padding: 3px 8px; border-radius: 6px; font-size: 12px; }
+    .get { background: #dbeafe; color: #1d4ed8; }
+    .post { background: #dcfce7; color: #15803d; }
+    .put { background: #fef3c7; color: #b45309; }
+    .del { background: #fee2e2; color: #b91c1c; }
+    pre { background: #0f172a; color: #e2e8f0; padding: 14px; border-radius: 10px; overflow-x: auto; font-size: 13px; margin-top: 10px; }
+    .btns { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+    button { background: #0284c7; color: #fff; border: none; padding: 8px 14px; border-radius: 8px; cursor: pointer; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>📋 RESTful API Quản Lý Công Việc Cá Nhân (Bài 05)</h1>
+      <p>Sinh viên: Lê Trần Thạnh (MSSV: CD-CNTT18B27) · Lớp: CĐ-CNTT18B · Express.js + MongoDB</p>
+    </header>
+    <div class="card">
+      <h2>Danh sách Endpoints RESTful API</h2>
+      <table>
+        <thead><tr><th>Method</th><th>Endpoint</th><th>Chức năng</th></tr></thead>
+        <tbody>
+          <tr><td><span class="m get">GET</span></td><td><code>/api/tasks</code></td><td>Lấy danh sách công việc</td></tr>
+          <tr><td><span class="m get">GET</span></td><td><code>/api/tasks/:id</code></td><td>Xem chi tiết công việc</td></tr>
+          <tr><td><span class="m post">POST</span></td><td><code>/api/tasks</code></td><td>Thêm công việc mới</td></tr>
+          <tr><td><span class="m put">PUT</span></td><td><code>/api/tasks/:id</code></td><td>Cập nhật công việc</td></tr>
+          <tr><td><span class="m del">DELETE</span></td><td><code>/api/tasks/:id</code></td><td>Xóa công việc</td></tr>
+          <tr><td><span class="m get">GET</span></td><td><code>/api/tasks?status=completed</code></td><td>Lọc công việc đã hoàn thành</td></tr>
+          <tr><td><span class="m get">GET</span></td><td><code>/api/tasks?priority=high</code></td><td>Lọc công việc ưu tiên cao</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="card">
+      <h2>Kiểm thử nhanh JSON trực tiếp</h2>
+      <div class="btns">
+        <button onclick="callApi('/api/tasks')">GET /api/tasks</button>
+        <button onclick="callApi('/api/tasks?status=completed')">GET ?status=completed</button>
+        <button onclick="callApi('/api/tasks?priority=high')">GET ?priority=high</button>
+      </div>
+      <pre id="out">Đang tải dữ liệu từ /api/tasks...</pre>
+    </div>
+  </div>
+  <script>
+    async function callApi(url) {
+      const res = await fetch(url);
+      const data = await res.json();
+      document.getElementById('out').textContent = `HTTP ${res.status} — ${url}\n\n` + JSON.stringify(data, null, 2);
+    }
+    callApi('/api/tasks');
+  </script>
+</body>
+</html>

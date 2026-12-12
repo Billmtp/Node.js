@@ -1,0 +1,40 @@
+{
+  "info": {
+    "name": "QuanlyCV - Bai 05 RESTful API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    { "name": "1. GET All Tasks", "request": { "method": "GET", "url": "http://localhost:3000/api/tasks" } },
+    { "name": "2. GET Completed Tasks", "request": { "method": "GET", "url": "http://localhost:3000/api/tasks?status=completed" } },
+    { "name": "3. GET High Priority Tasks", "request": { "method": "GET", "url": "http://localhost:3000/api/tasks?priority=high" } },
+    { "name": "4. GET Task By ID", "request": { "method": "GET", "url": "http://localhost:3000/api/tasks/65f000000000000000000001" } },
+    {
+      "name": "5. POST Create Task",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"title\": \"Ôn tập MongoDB\",\n  \"description\": \"Thực hành CRUD với Express\",\n  \"dueDate\": \"2026-12-20\",\n  \"priority\": \"high\",\n  \"status\": \"pending\"\n}" },
+        "url": "http://localhost:3000/api/tasks"
+      }
+    },
+    {
+      "name": "6. POST Invalid Task (400)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"title\": \"\",\n  \"priority\": \"urgent\"\n}" },
+        "url": "http://localhost:3000/api/tasks"
+      }
+    },
+    {
+      "name": "7. PUT Update Task",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"status\": \"completed\"\n}" },
+        "url": "http://localhost:3000/api/tasks/65f000000000000000000002"
+      }
+    },
+    { "name": "8. DELETE Task", "request": { "method": "DELETE", "url": "http://localhost:3000/api/tasks/65f000000000000000000003" } }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "bai05-quanlycv-restful-api",
+  "version": "1.0.0",
+  "description": "Bài 05: Xây dựng RESTful API quản lý công việc cá nhân (Express + MongoDB)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mongodb": "^6.10.0"
+  },
+  "author": "Lê Trần Thạnh - CD-CNTT18B27",
+  "license": "ISC"
+}

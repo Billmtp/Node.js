@@ -42,3 +42,8 @@
 * **[Bt03](./Bài%2004%20-%20Xây%20dựng%20web%20với%20nền%20tảng%20Express/Bt03/):** Bài 03. Xây dựng hệ thống giám sát truy cập (`app.js`)
 * **[Bt04](./Bài%2004%20-%20Xây%20dựng%20web%20với%20nền%20tảng%20Express/Bt04/):** Bài 04. Xây dựng ứng dụng tính điểm học tập (`app.js` + Pug)
 * **[Bt05](./Bài%2004%20-%20Xây%20dựng%20web%20với%20nền%20tảng%20Express/Bt05/):** Bài 05. Xây dựng website quản lý thư viện theo mô hình MVC (`app.js`)
+
+---
+
+### [Bài 05 - Xây dựng ứng dụng web hướng máy chủ](./Bài%2005%20-%20Xây%20dựng%20ứng%20dụng%20web%20hướng%20máy%20chủ/)
+* **Nhiệm vụ:** Bài tập. Xây dựng RESTful API quản lý công việc cá nhân (`app.js`, Express + MongoDB, `models/`, `controllers/`, `routes/`, Postman collection) — [`README.md`](./Bài%2005%20-%20Xây%20dựng%20ứng%20dụng%20web%20hướng%20máy%20chủ/README.md)
